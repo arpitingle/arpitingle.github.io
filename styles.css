@@ -76,7 +76,7 @@ h1 {
     color: #1e303b;
     font-family: var(--site-font);
     font-size: clamp(2.1rem, 7vw, 2.75rem);
-    font-weight: 700;
+    font-weight: 400;
     letter-spacing: -0.03em;
     line-height: 1.15;
 }
@@ -214,15 +214,7 @@ ul li {
 }
 
 .social-links {
-    display: flex;
-    gap: 0.6rem;
     margin: 1.1rem 0 0;
-    padding: 0;
-    list-style: none;
-}
-
-.social-links li {
-    margin: 0;
 }
 
 .social-links a {
