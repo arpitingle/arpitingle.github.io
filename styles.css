@@ -5,7 +5,7 @@
     --line: #dedbd3;
     --accent: #285b7d;
     --accent-dark: #173f5a;
-    --sans: 'Quicksand', 'Helvetica Neue', Arial, sans-serif;
+    --site-font: 'Didact Gothic', Arial, sans-serif;
 }
 
 * {
@@ -18,7 +18,7 @@ body {
     padding: clamp(1.25rem, 4vw, 3.5rem) 1.25rem;
     background: var(--paper);
     color: var(--ink);
-    font-family: var(--sans);
+    font-family: var(--site-font);
     font-size: 18px;
     line-height: 1.7;
 }
@@ -35,7 +35,7 @@ nav {
     margin-bottom: 2.4rem;
     padding-bottom: 0.7rem;
     border-bottom: 1px solid var(--line);
-    font-family: var(--sans);
+    font-family: var(--site-font);
     font-size: 0.88rem;
 }
 
@@ -60,7 +60,7 @@ h1,
 h2,
 h3 {
     color: #1e303b;
-    font-family: var(--sans);
+    font-family: var(--site-font);
     line-height: 1.25;
 }
 
@@ -74,11 +74,16 @@ h1 {
 .lead-in {
     margin: 0 0 0.5rem;
     color: #1e303b;
-    font-family: var(--sans);
+    font-family: var(--site-font);
     font-size: clamp(2.1rem, 7vw, 2.75rem);
     font-weight: 700;
     letter-spacing: -0.03em;
     line-height: 1.15;
+}
+
+.lead-in-p {
+    display: inline-block;
+    margin-left: 0.06em;
 }
 
 h2 {
@@ -125,14 +130,14 @@ ul li {
     max-width: 36rem;
     margin-bottom: 1.8rem;
     color: var(--muted);
-    font-family: var(--sans);
+    font-family: var(--site-font);
     font-size: 1.05rem;
     font-weight: 500;
     line-height: 1.5;
 }
 
 .bio-copy {
-    font-family: var(--sans);
+    font-family: var(--site-font);
 }
 
 .post-list {
@@ -159,7 +164,7 @@ ul li {
 .post-meta {
     flex: 0 0 auto;
     color: var(--muted);
-    font-family: var(--sans);
+    font-family: var(--site-font);
     font-size: 0.7rem;
     letter-spacing: 0.02em;
     white-space: nowrap;
@@ -172,32 +177,56 @@ ul li {
 
 .post-date {
     color: var(--muted);
-    font-family: var(--sans);
+    font-family: var(--site-font);
     font-size: 0.78rem;
 }
 
 .more-link {
     margin-top: 1.35rem;
     color: var(--muted);
-    font-family: var(--sans);
+    font-family: var(--site-font);
     font-size: 0.85rem;
 }
 
-.current-reading {
-    margin-bottom: 2rem;
-    padding: 0.8rem 1rem;
-    border-left: 3px solid var(--accent);
-    background: #f4f1ea;
+.home-reading {
+    margin-top: 1.35rem;
 }
 
 .section-title {
     margin: 0 0 0.3rem;
     color: var(--muted);
-    font-family: var(--sans);
+    font-family: var(--site-font);
     font-size: 0.76rem;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
+}
+
+.reading-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    line-height: 1.45;
+}
+
+.reading-list li {
+    margin: 0;
+}
+
+.social-links {
+    display: flex;
+    gap: 0.6rem;
+    margin: 1.1rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.social-links li {
+    margin: 0;
+}
+
+.social-links a {
+    text-decoration: none;
 }
 
 .book-section {
@@ -214,35 +243,6 @@ ul li {
 .book-list li {
     padding-left: 0.15rem;
     margin-bottom: 0.38rem;
-}
-
-.find-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    border-top: 1px solid var(--line);
-}
-
-.find-list li {
-    margin: 0;
-    border-bottom: 1px solid var(--line);
-}
-
-.find-list a {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0.85rem 0;
-    color: var(--accent-dark);
-    font-family: var(--sans);
-    font-size: 1rem;
-    text-decoration: none;
-}
-
-.find-list a::after {
-    content: '↗';
-    color: var(--muted);
-    font-size: 0.9em;
 }
 
 .note-index {
@@ -264,7 +264,7 @@ ul li {
 
 .note-index a {
     color: var(--accent-dark);
-    font-family: var(--sans);
+    font-family: var(--site-font);
     font-size: 0.92rem;
     text-decoration: none;
 }
@@ -283,7 +283,7 @@ ul li {
     flex: 0 0 auto;
     margin-left: 0.4rem;
     color: var(--muted);
-    font-family: var(--sans);
+    font-family: var(--site-font);
     font-size: 0.74rem;
     letter-spacing: 0.02em;
     white-space: nowrap;
